@@ -16,9 +16,9 @@ export default function AppNavigator() {
       <Stack.Navigator initialRouteName="Home">
         <Stack.Screen name="Home" component={HomeScreen} options={{ title: 'Medical Assistant' }} />
         <Stack.Screen name="MedicineDetail" component={MedicineDetailScreen} options={{ title: 'Medicine Details' }} />
-        <Stack.Screen name="Chatbot" component={ChatbotScreen} options={{ title: 'AI Assistant' }} />
+        <Stack.Screen name="Chatbot" component={ChatbotScreen} options={{ title: 'Medical Assistant' }} />
         <Stack.Screen name="Pillbox" component={PillboxScreen} options={{ title: 'Interaction Checker' }} />
-        <Stack.Screen name="Scanner" component={ScannerScreen} options={{ title: 'Vision AI Scanner' }} />
+        <Stack.Screen name="Scanner" component={ScannerScreen} options={{ title: 'Intelligent Scanner' }} />
       </Stack.Navigator>
     </NavigationContainer>
   );

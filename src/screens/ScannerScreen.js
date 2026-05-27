@@ -66,8 +66,8 @@ export default function ScannerScreen() {
       <ScrollView contentContainerStyle={styles.scrollContent}>
         
         <View style={styles.header}>
-          <Text style={styles.title}>Vision AI Scanner</Text>
-          <Text style={styles.subtitle}>Scan a messy prescription or an unknown pill, and the AI will analyze it.</Text>
+          <Text style={styles.title}>Intelligent Scanner</Text>
+          <Text style={styles.subtitle}>Scan a messy prescription or an unknown pill, and the system will analyze it.</Text>
         </View>
 
         <View style={styles.controlsRow}>
@@ -86,7 +86,7 @@ export default function ScannerScreen() {
         </View>
 
         <TouchableOpacity style={styles.langButton} onPress={toggleLanguage}>
-          <Text style={styles.langText}>Translate Output To: {language} 🔄</Text>
+          <Text style={styles.langText}>Translate Output To: {language}</Text>
         </TouchableOpacity>
 
         <View style={styles.imageContainer}>
@@ -101,10 +101,10 @@ export default function ScannerScreen() {
 
         <View style={styles.buttonRow}>
           <TouchableOpacity style={styles.actionButton} onPress={() => pickImage(true)}>
-            <Text style={styles.actionText}>📷 Camera</Text>
+            <Text style={styles.actionText}>Camera</Text>
           </TouchableOpacity>
           <TouchableOpacity style={styles.actionButton} onPress={() => pickImage(false)}>
-            <Text style={styles.actionText}>🖼️ Gallery</Text>
+            <Text style={styles.actionText}>Gallery</Text>
           </TouchableOpacity>
         </View>
 
@@ -120,7 +120,7 @@ export default function ScannerScreen() {
 
         {resultText ? (
           <View style={styles.resultCard}>
-            <Text style={styles.resultTitle}>AI Analysis:</Text>
+            <Text style={styles.resultTitle}>Analysis Result:</Text>
             <Text style={styles.resultBody}>{resultText}</Text>
           </View>
         ) : null}

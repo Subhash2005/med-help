@@ -60,22 +60,22 @@ export default function HomeScreen({ navigation }) {
           {isLoading ? (
             <ActivityIndicator color="#fff" />
           ) : (
-            <Text style={styles.searchButtonText}>Search AI</Text>
+            <Text style={styles.searchButtonText}>Search</Text>
           )}
         </TouchableOpacity>
       </View>
       
       <View style={styles.infoContainer}>
         <Text style={styles.infoText}>
-          Search for any medicine, syrup, or injection worldwide. Our AI will analyze vast medical databases to fetch the exact information you need based on your selected role.
+          Search for any medicine, syrup, or injection worldwide. Our system will analyze vast medical databases to fetch the exact information you need based on your selected role.
         </Text>
         
         <TouchableOpacity style={styles.pillboxButton} onPress={() => navigation.navigate('Pillbox')}>
-          <Text style={styles.pillboxButtonText}>💊 Check Drug Interactions</Text>
+          <Text style={styles.pillboxButtonText}>Check Drug Interactions</Text>
         </TouchableOpacity>
 
         <TouchableOpacity style={styles.scannerButton} onPress={() => navigation.navigate('Scanner')}>
-          <Text style={styles.pillboxButtonText}>📷 Scan Prescription / Pill</Text>
+          <Text style={styles.pillboxButtonText}>Scan Prescription / Pill</Text>
         </TouchableOpacity>
       </View>
 

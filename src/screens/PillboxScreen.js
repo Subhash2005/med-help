@@ -109,7 +109,7 @@ export default function PillboxScreen() {
               <Text style={styles.resultText}>{String(interactionResult.recommendation).replace(/[*]/g, '')}</Text>
               
               <Text style={styles.disclaimerText}>
-                ⚠️ This is an AI analysis and not professional medical advice. Always consult your doctor before changing your medication regimen.
+                ⚠️ This is an automated analysis and not professional medical advice. Always consult your doctor before changing your medication regimen.
               </Text>
             </View>
           }
